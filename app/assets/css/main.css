@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #008444;
+  --primary-light: #89C33F;
+  --primary-dark: #006B37;
+  --secondary: #89C33F;
+  --background: #FDFDFF;
+  --text: #1A1A1A;
+  --border: #F0F0F0;
+}
+
+html,
+body,
+* {
+  font-family: 'Onest', 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--text);
+  margin: 0;
+  padding: 0;
+  line-height: 1.5;
+}
+
+/* Minimalist Professional Card */
+.card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 2rem;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  border-color: var(--primary-light);
+}
+
+/* Professional Primary Button */
+.btn-primary {
+  @apply bg-primary text-white px-6 py-3.5 rounded-2xl font-bold text-sm transition-all duration-300 border border-primary;
+}
+
+.btn-primary:hover {
+  @apply bg-primary-dark border-primary-dark;
+}
+
+.btn-secondary {
+  @apply bg-gray-50 text-gray-700 px-6 py-3.5 rounded-2xl font-bold text-sm transition-all duration-300 border border-gray-100;
+}
+
+.btn-secondary:hover {
+  @apply bg-gray-100 border-gray-200 text-gray-900;
+}
+
+.hide-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Custom Input Styling */
+.input-field {
+  @apply w-full px-5 py-4 text-sm font-semibold border border-gray-200 rounded-2xl focus:border-primary focus:ring-4 focus:ring-primary-light/10 focus:outline-none transition-all duration-300 bg-white placeholder:text-gray-300 text-gray-900;
+}
+
+/* Transitions */
+.fade-enter-active, .fade-leave-active {
+  transition: all 0.3s ease;
+}
+.fade-enter-from {
+  opacity: 0;
+  transform: translateY(10px);
+}
+.fade-leave-to {
+  opacity: 0;
+  transform: translateY(-10px);
+}
